@@ -4,13 +4,15 @@ import { useState } from "react";
 import type { SpotMockId } from "@/content/types";
 import { updateProgress, useProgress } from "@/lib/progress";
 import { CheckIcon, SearchIcon } from "../icons";
-import { BrokenDrinkCard, BrokenMenuCard, BrokenPromo } from "./mocks";
+import { BrokenComposition, BrokenDrinkCard, BrokenMenuCard, BrokenPromo, BrokenSpacing } from "./mocks";
 import { SpotContext, type Ctx } from "./spot";
 
 const MOCKS: Record<SpotMockId, React.ComponentType> = {
   "broken-drink-card": BrokenDrinkCard,
   "broken-promo": BrokenPromo,
   "broken-menu-card": BrokenMenuCard,
+  "broken-spacing": BrokenSpacing,
+  "broken-composition": BrokenComposition,
 };
 
 export function SpotErrors({

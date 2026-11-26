@@ -11,7 +11,15 @@ export type DemoId =
   | "palette-builder"
   | "hierarchy-toggle"
   | "type-scale"
-  | "reading-comfort";
+  | "reading-comfort"
+  | "spacing-card"
+  | "layout-grid"
+  | "gestalt"
+  | "squint-test"
+  | "auto-layout"
+  | "hug-fill-fixed"
+  | "main-instance"
+  | "variants";
 
 /** Живые HTML-схемы внутри теории. Реестр: components/figures/index.tsx */
 export type FigureId =
@@ -24,10 +32,26 @@ export type FigureId =
   | "palette-roles"
   | "single-accent"
   | "type-levers"
-  | "chat-list-type";
+  | "chat-list-type"
+  | "spacing-scale"
+  | "inner-outer"
+  | "grid-anatomy"
+  | "ios-list"
+  | "reading-order"
+  | "focal-point"
+  | "auto-layout-anatomy"
+  | "nested-layouts"
+  | "hug-buttons"
+  | "component-anatomy"
+  | "button-family";
 
-/** Макеты для режима «Найди 5 ошибок». Реестр: components/spot/index.tsx */
-export type SpotMockId = "broken-drink-card" | "broken-promo" | "broken-menu-card";
+/** Макеты для режима «Найди 5 ошибок». Реестр: components/spot/spot-errors.tsx */
+export type SpotMockId =
+  | "broken-drink-card"
+  | "broken-promo"
+  | "broken-menu-card"
+  | "broken-spacing"
+  | "broken-composition";
 
 /**
  * Блок текста. Внутри строк работает простая разметка:

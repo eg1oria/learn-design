@@ -27,7 +27,7 @@ export function Rich({ text }: { text: string }) {
           return (
             <code
               key={i}
-              className="rounded bg-surface-2 px-1.5 py-0.5 font-sans text-[0.9em] font-medium text-fg"
+              className="rounded bg-surface-2 px-1.5 py-0.5 font-sans text-[0.9em] font-medium whitespace-nowrap text-fg"
             >
               {part.slice(1, -1)}
             </code>

@@ -226,6 +226,47 @@ export const shortcuts = {
     module: 3,
   },
 
+  // Модуль 4 — отступы и сетки
+  "layout-grid": {
+    action: "Показать / скрыть Layout grid",
+    mac: ["⌃", "G"],
+    win: ["Ctrl", "Shift", "4"],
+    module: 4,
+  },
+  rulers: { action: "Линейки", mac: ["⇧", "R"], win: ["Shift", "R"], module: 4, note: "из линеек вытягиваются направляющие" },
+  "nudge-big": {
+    action: "Сдвиг на 8 px вместо 10",
+    mac: ["⇧", "←↑→↓"],
+    win: ["Shift", "←↑→↓"],
+    module: 4,
+    note: "шаг меняется в Preferences → Nudge amount",
+  },
+
+  // Модуль 6 — Auto Layout
+  "auto-layout": { action: "Добавить Auto Layout", mac: ["⇧", "A"], win: ["Shift", "A"], module: 6 },
+  "remove-auto-layout": {
+    action: "Убрать Auto Layout",
+    mac: ["⌥", "⇧", "A"],
+    win: ["Alt", "Shift", "A"],
+    module: 6,
+  },
+
+  // Модуль 7 — компоненты
+  "create-component": {
+    action: "Создать компонент",
+    mac: ["⌥", "⌘", "K"],
+    win: ["Ctrl", "Alt", "K"],
+    module: 7,
+  },
+  "detach-instance": {
+    action: "Отвязать экземпляр (Detach)",
+    mac: ["⌥", "⌘", "B"],
+    win: ["Ctrl", "Alt", "B"],
+    module: 7,
+  },
+  "layers-tab": { action: "Вкладка Layers", mac: ["⌥", "1"], win: ["Alt", "1"], module: 7 },
+  "assets-tab": { action: "Вкладка Assets: компоненты", mac: ["⌥", "2"], win: ["Alt", "2"], module: 7 },
+
   // Сдача работ
   "copy-link": {
     action: "Ссылка на выделенный фрейм",

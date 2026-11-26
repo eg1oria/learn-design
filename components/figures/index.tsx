@@ -3,8 +3,21 @@ import type { FigureId } from "@/content/types";
 import { FrameNesting, GroupVsFrame, LayersOrder, ShapesToIcon } from "./basics";
 import { ColorModels, FillStroke, PaletteRoles, SingleAccent } from "./color";
 import { ChatListType, TypeLevers } from "./type";
+import { FocalPoint, GridAnatomy, InnerOuter, IosList, ReadingOrder, SpacingScale } from "./layout";
+import { AutoLayoutAnatomy, ButtonFamily, ComponentAnatomy, HugButtons, NestedLayouts } from "./system";
 
 const FIGURES: Record<FigureId, ComponentType> = {
+  "spacing-scale": SpacingScale,
+  "inner-outer": InnerOuter,
+  "grid-anatomy": GridAnatomy,
+  "ios-list": IosList,
+  "reading-order": ReadingOrder,
+  "focal-point": FocalPoint,
+  "auto-layout-anatomy": AutoLayoutAnatomy,
+  "nested-layouts": NestedLayouts,
+  "hug-buttons": HugButtons,
+  "component-anatomy": ComponentAnatomy,
+  "button-family": ButtonFamily,
   "layers-order": LayersOrder,
   "frame-nesting": FrameNesting,
   "group-vs-frame": GroupVsFrame,
